@@ -1,0 +1,102 @@
+# Flutter / Dart
+.dart_tool/
+.pub/
+.pub-cache/
+.pub-data/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+*.lock
+*.iml
+*.iws
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Android / IntelliJ
+*.ipr
+.idea/
+gradle/
+local.properties
+*.keystore
+*.jks
+android/.gradle/
+android/app/debug.keystore
+android/app/release.keystore
+android/app/google-services.json
+android/app/src/debug/
+android/app/src/profile/
+android/app/src/release/
+android/captures/
+android/app/build/
+
+# iOS / Xcode
+*.xcuserstate
+*.xcworkspace
+*.xcscheme
+*.xcuserdatad
+*.xcuserdata
+Pods/
+Podfile.lock
+ios/.symlinks/
+ios/Podfile
+ios/Podfile.lock
+ios/Flutter/App.framework/
+ios/Flutter/Flutter.framework/
+ios/Flutter/Flutter.podspec
+ios/Flutter/Generated.xcconfig
+ios/Flutter/engine/
+ios/Flutter/ephemeral/
+ios/Runner/GeneratedPluginRegistrant.*
+ios/Runner/Pods/
+ios/Runner/Runner.xcodeproj/project.xcworkspace/xcuserdata/
+ios/Runner/Runner.xcodeproj/xcuserdata/
+ios/Runner.xcodeproj/project.xcworkspace/xcuserdata/
+ios/Runner.xcodeproj/xcuserdata/
+ios/Runner.xcworkspace/xcuserdata/
+ios/ServiceDefinitions.json
+ios/Runner/GoogleService-Info.plist
+
+# Web
+build/web/
+.dart_tool/web/
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# IntelliJ / Android Studio
+out/
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# macOS
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Coverage
+coverage/
+lcov.info
+
+# Dart analysis
+.dartanalyzer-stamp
+
+# Flutter packages
+.packages
+
+# Firebase
+google-services.json
+GoogleService-Info.plist
+
+# Environment / Secrets
+.env
+*.env
+*.pem
+*.key
